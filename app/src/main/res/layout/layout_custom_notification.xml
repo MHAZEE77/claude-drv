@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="4dp"
+    android:id="@+id/custom_notification_layout"
+    android:background="@drawable/layout_notification_bg"
+    android:orientation="vertical"
+    android:paddingVertical="8dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="3"
+        android:paddingHorizontal="8dp">
+
+        <TextView
+            android:id="@+id/notification_title"
+            style="@style/title_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="2.5"
+            android:layout_gravity="start"
+            android:text="@string/notification_title" />
+
+        <TextView
+            style="@style/sub_title_gray_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_weight=".5"
+            android:gravity="end"
+            android:text="@string/now" />
+
+
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/notification_description"
+        style="@style/sub_title_gray_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:paddingHorizontal="8dp"
+        android:text="@string/notification_description" />
+
+
+
+</LinearLayout>

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:padding="8dp"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    android:background="@drawable/items_border">
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/tv_deliveryName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/sub_title_style"
+            android:layout_centerVertical="true"
+            android:text="#95421Ab"
+            />
+        <TextView
+            android:id="@+id/tv_deliveryStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/sub_title_style"
+            android:gravity="center"
+            android:textAlignment="center"
+            android:layout_alignParentEnd="true"
+            android:textColor="@color/colorWhite"
+            android:background="@drawable/pending_status_bg"
+            android:text="@string/status_pending"
+            />
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp">
+        <TextView
+            android:id="@+id/tv_deliveryPieces"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/title_style"
+            android:layout_centerVertical="true"
+            android:text="2 Pieces"
+            />
+        <TextView
+            android:id="@+id/tv_deliveryDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/sub_title_gray_style"
+            android:gravity="center"
+            android:layout_alignParentEnd="true"
+             android:text="12-11-2023 05:00 pm"
+             />
+    </RelativeLayout>
+</LinearLayout>

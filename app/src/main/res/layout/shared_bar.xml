@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/sharedBar"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="50dp"
+    android:paddingTop="4dp"
+    android:paddingBottom="4dp"
+    android:background="@color/colorPrimary">
+    <ImageView
+        android:id="@+id/ivSharedBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/back_icon"
+        android:layout_centerVertical="true"
+       android:padding="8dp"
+        app:tint="@color/colorWhite" />
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        >
+        <ImageView
+            android:id="@+id/ivBaseLogo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/logo_ic"
+            />
+        <TextView
+            android:id="@+id/tvSharedBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:layout_toEndOf="@+id/ivBaseLogo"
+            android:layout_centerVertical="true"
+            android:layout_marginStart="32dp"
+            style="@style/title_style"
+            android:textColor="@color/colorWhite"
+            />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/screenBG"
+    android:fillViewport="true"
+    tools:context=".app.tasks.collectMoney.fragment.CollectMoneyFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="16dp">
+
+        <include
+            layout="@layout/shared_bar"
+            android:id="@+id/collectBar"
+            />
+
+
+    <TextView
+        android:id="@+id/orderNumber"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="16dp"
+        android:layout_marginTop="28dp"
+        android:fontFamily="@font/bold_medium"
+        android:textColor="@color/colorBackgroundDark"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/collectBar"
+        tools:text="Order 20" />
+
+    <TextView
+        android:id="@+id/packagesCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:fontFamily="@font/regular"
+        android:textColor="@color/darkGray"
+        app:layout_constraintStart_toStartOf="@id/orderNumber"
+        app:layout_constraintTop_toBottomOf="@id/orderNumber"
+        tools:text="2 Package " />
+
+    <LinearLayout
+        android:id="@+id/collectingLinear"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/solid_white_bg"
+        android:orientation="vertical"
+        android:padding="14dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/orderNumber"
+        app:layout_constraintTop_toBottomOf="@id/packagesCount">
+
+        <TextView
+            android:id="@+id/collectingAmountTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:fontFamily="@font/regular"
+            android:text="@string/collecting_amount"
+            android:textColor="@color/colorBlack"
+            android:textSize="16sp" />
+
+        <TextView
+            android:id="@+id/collectingAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:fontFamily="@font/bold_medium"
+            tools:text="@string/_200_0_sar"
+            android:textColor="@color/colorBlack"
+            android:textSize="16sp" />
+
+    </LinearLayout>
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvPackages"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layoutManager="androidx.recyclerview.widget.LinearLayoutManager"
+        app:layout_constraintEnd_toEndOf="@id/collectingLinear"
+        app:layout_constraintStart_toStartOf="@id/collectingLinear"
+        app:layout_constraintTop_toBottomOf="@id/collectingLinear"
+        tools:itemCount="1"
+        tools:listitem="@layout/item_package" />
+
+    <TextView
+        android:id="@+id/cashTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/regular"
+        android:text="@string/cash"
+        android:textColor="@color/colorBlack"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/rvPackages"
+        app:layout_constraintTop_toBottomOf="@id/rvPackages" />
+
+    <EditText
+        android:id="@+id/cashValue"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/item_package_bg"
+        android:padding="14dp"
+        android:hint="0.0"
+        android:inputType="numberDecimal"
+        android:textColor="@color/tabTextColor"
+        app:layout_constraintEnd_toEndOf="@id/rvPackages"
+        app:layout_constraintStart_toStartOf="@id/cashTv"
+        app:layout_constraintTop_toBottomOf="@id/cashTv" />
+
+    <TextView
+        android:id="@+id/noteTv"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:fontFamily="@font/regular"
+        android:text="@string/note_2"
+        android:textColor="@color/colorBlack"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="@id/rvPackages"
+        app:layout_constraintTop_toBottomOf="@id/cashValue" />
+
+    <EditText
+        android:id="@+id/etNote"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="8dp"
+        android:background="@drawable/item_package_bg"
+        android:fontFamily="@font/regular"
+        android:gravity="top"
+        android:hint="@string/collect_note_hint"
+        android:inputType="text"
+        android:padding="14dp"
+        android:textColor="@color/colorBlack"
+        android:textColorHint="@color/tabTextColor"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@id/rvPackages"
+        app:layout_constraintHeight_percent=".15"
+        app:layout_constraintStart_toStartOf="@id/cashTv"
+        app:layout_constraintTop_toBottomOf="@id/noteTv" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonNext"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/button_next_bg"
+        android:fontFamily="@font/bold_medium"
+        android:text="@string/next"
+        android:textAllCaps="false"
+        android:enabled="false"
+        android:textColor="@color/colorWhite"
+        android:textSize="16sp"
+        app:layout_constraintEnd_toEndOf="@id/etNote"
+        app:layout_constraintStart_toStartOf="@id/etNote"
+        app:layout_constraintTop_toBottomOf="@id/etNote"
+        />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>
+
+
+
+
+
+
+
+
+
+
+

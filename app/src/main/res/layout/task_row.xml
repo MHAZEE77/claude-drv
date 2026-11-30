@@ -1,0 +1,285 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <com.google.android.material.card.MaterialCardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="8dp"
+        app:cardCornerRadius="0dp"
+        app:cardElevation="2dp"
+        app:rippleColor="@color/colorAccent">
+
+        <LinearLayout
+            android:id="@+id/cardView"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="?attr/selectableItemBackground"
+            android:checkable="true"
+            android:clickable="true"
+            android:focusable="true"
+            android:orientation="horizontal">
+
+            <View
+                android:id="@+id/sideLineView"
+                android:layout_width="10dp"
+                android:layout_height="match_parent"
+                android:background="@color/failure" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp"
+                android:orientation="vertical">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:orientation="horizontal">
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/numberTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_marginEnd="16dp"
+                                android:textColor="@color/primaryText"
+                                android:textSize="16sp"
+                                android:textStyle="bold"
+                                tools:text="1" />
+
+                            <TextView
+                                android:id="@+id/typeTextView"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:layout_gravity="center"
+                                android:textColor="@color/primaryText"
+                                android:textSize="14sp"
+                                tools:text="Delivery" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/nameTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="8dp"
+                            android:textColor="@color/primaryText"
+                            android:textSize="14sp"
+                            tools:text="Khalid Ahmed" />
+
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginEnd="16dp"
+                    android:layout_marginTop="8dp"
+                    android:orientation="horizontal">
+                    <TextView
+                        android:id="@+id/timeTextView"
+                        android:layout_width="wrap_content"
+                        android:maxLines="1"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/primaryText"
+                        android:textSize="14sp"
+                        tools:text="12:00 PM - 02:00 PM 12:00 PM - 02:00 PM 12:00 PM - 02:00 PM" />
+
+                    <TextView
+                        android:id="@+id/dateTextView"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:maxLines="1"
+                        android:textColor="@color/primaryText"
+                        tools:text="24 Jun" />
+                </LinearLayout>
+
+                <RelativeLayout
+                    android:id="@+id/fromAddressContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp">
+
+                    <ImageView
+                        android:id="@+id/fromCircle"
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_alignTop="@id/fromAddressView"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp"
+                        app:srcCompat="@drawable/ic_arrow_circle_up"
+                        app:tint="@color/failure" />
+
+                    <LinearLayout
+                        android:id="@+id/fromAddressView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_toEndOf="@id/fromCircle"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/fromCityTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/primaryText"
+                            android:textSize="14sp"
+                            tools:text="43324 Kamieńskiego 11, Cracow" />
+
+                        <TextView
+                            android:id="@+id/fromStreetTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:textColor="@color/primaryText"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            tools:text="Bonarka City Center" />
+                    </LinearLayout>
+
+                </RelativeLayout>
+
+                <RelativeLayout
+                    android:id="@+id/toAddressContainer"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp">
+
+                    <ImageView
+                        android:id="@+id/toCircle"
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_alignTop="@id/toAddressView"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp"
+                        app:srcCompat="@drawable/ic_arrow_circle_down"
+                        app:tint="@color/success" />
+
+                    <LinearLayout
+                        android:id="@+id/toAddressView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_alignParentEnd="true"
+                        android:layout_toEndOf="@id/toCircle"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/toCityTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:textColor="@color/primaryText"
+                            android:textSize="14sp"
+                            tools:text="43324 Kamieńskiego 11, Cracow" />
+
+                        <TextView
+                            android:id="@+id/toStreetTextView"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_marginTop="2dp"
+                            android:textColor="@color/primaryText"
+                            android:textSize="14sp"
+                            android:textStyle="bold"
+                            tools:text="Bonarka City Center" />
+                    </LinearLayout>
+
+                </RelativeLayout>
+
+
+<!--                <LinearLayout-->
+<!--                    android:layout_width="match_parent"-->
+<!--                    android:layout_height="wrap_content"-->
+<!--                    android:layout_marginTop="10dp"-->
+<!--                    android:orientation="horizontal">-->
+
+<!--                    <ImageView-->
+<!--                        android:layout_width="26dp"-->
+<!--                        android:layout_height="26dp"-->
+<!--                        android:layout_gravity="center_vertical"-->
+<!--                        android:layout_marginEnd="16dp"-->
+<!--                        app:srcCompat="@drawable/ic_time_speed"-->
+<!--                        app:tint="@color/colorAccent" />-->
+
+<!--                    <TextView-->
+<!--                        android:id="@+id/timeTextView"-->
+<!--                        android:layout_width="wrap_content"-->
+<!--                        android:layout_height="wrap_content"-->
+<!--                        android:layout_gravity="center"-->
+<!--                        android:textColor="@color/primaryText"-->
+<!--                        android:textSize="14sp"-->
+<!--                        tools:text="12:00 PM - 02:00 PM" />-->
+
+<!--                </LinearLayout>-->
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="10dp"
+                    android:orientation="horizontal">
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_gravity="center_vertical"
+                        android:layout_marginEnd="16dp"
+                        app:srcCompat="@drawable/ic_parcel_weight"
+                        app:tint="@color/colorPrimary" />
+
+                    <TextView
+                        android:id="@+id/piecesTextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:textColor="@color/primaryText"
+                        android:textSize="14sp"
+                        tools:text="3 pieces" />
+
+                    <View
+                        android:layout_width="0dp"
+                        android:layout_height="0dp"
+                        android:layout_weight="1" />
+
+                    <ImageView
+                        android:layout_width="26dp"
+                        android:layout_height="26dp"
+                        android:layout_gravity="center"
+                        android:layout_marginEnd="16dp"
+                        app:srcCompat="@drawable/ic_money"
+                        app:tint="@color/colorPrimary" />
+
+                    <TextView
+                        android:id="@+id/codTextView"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="center"
+                        android:textColor="@color/primaryText"
+                        android:textSize="14sp"
+                        tools:text="200 SAR" />
+
+                </LinearLayout>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/statusButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    tools:text="@string/status_assigned"/>
+
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

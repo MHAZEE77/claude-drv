@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:id="@+id/reportsBar"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:id="@+id/rel_headerLayout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/screenBG">
+        <ImageView
+            android:id="@+id/iv_sheetBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:src="@drawable/back_icon"
+            android:padding="20dp"
+            />
+        <TextView
+            android:id="@+id/tv_sheetCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            style="@style/title_style"
+            android:padding="8dp"
+            android:layout_centerVertical="true"
+            android:layout_centerHorizontal="true"
+            android:fontFamily="@font/bold_medium"/>
+        <ImageView
+            android:id="@+id/iv_sheetCopy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:padding="8dp"
+            android:layout_centerVertical="true"
+            android:src="@drawable/copy_ic"
+
+            />
+    </RelativeLayout>
+</LinearLayout>

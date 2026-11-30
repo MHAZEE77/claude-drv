@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextView
+    android:id="@+id/tv_markerNumber"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:layout_centerInParent="true"
+    android:text="3"
+    android:background="@drawable/trip_pin"
+    style="@style/title_style"
+    android:gravity="center"
+    xmlns:android="http://schemas.android.com/apk/res/android" />

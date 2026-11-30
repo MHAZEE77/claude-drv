@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:orientation="vertical"
+    android:layout_margin="4dp"
+    android:padding="16dp"
+    android:background="@drawable/items_border"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView
+        android:id="@+id/tv_odometerItemValue"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="22,500"
+        style="@style/title_style"
+        />
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/tv_itemUserName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="S.saleh"
+            style="@style/sub_title_style"
+            />
+        <TextView
+            android:id="@+id/tv_itemLatestReading"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="12-10-2023"
+            style="@style/sub_title_gray_style"
+            android:layout_alignParentEnd="true"
+            />
+    </RelativeLayout>
+</LinearLayout>

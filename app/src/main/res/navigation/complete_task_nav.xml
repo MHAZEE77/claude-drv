@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/complete_task_nav"
+    app:startDestination="@id/collectMoneyFragment">
+    <fragment
+        android:id="@+id/collectMoneyFragment"
+        android:name="com.silkysys.driver.app.tasks.collectMoney.fragment.CollectMoneyFragment"
+        android:label="fragment_collect_money"
+        tools:layout="@layout/fragment_collect_money" >
+        <action
+            android:id="@+id/action_collectMoneyFragment_to_PODFragment"
+            app:destination="@id/PODFragment" />
+        <action
+            android:id="@+id/action_collectMoneyFragment_to_exceptionReasonsFragment"
+            app:destination="@id/exceptionReasonsFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/PODFragment"
+        android:name="com.silkysys.driver.app.tasks.pod.fragment.PODFragment"
+        android:label="fragment_p_o_d"
+        tools:layout="@layout/fragment_p_o_d" >
+        <action
+            android:id="@+id/action_PODFragment_to_completeTaskFragment"
+            app:destination="@id/completeTaskFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/completeTaskFragment"
+        android:name="com.silkysys.driver.app.tasks.completeTask.fragment.CompleteTaskFragment"
+        android:label="fragment_complete_task"
+        tools:layout="@layout/fragment_complete_task" />
+    <fragment
+        android:id="@+id/exceptionReasonsFragment"
+        android:name="com.silkysys.driver.app.tasks.exceptions.fragment.ExceptionReasonsFragment"
+        android:label="fragment_exception_reasons"
+        tools:layout="@layout/fragment_exception_reasons" >
+        <argument
+            android:name="status"
+            app:argType="string"
+            app:nullable="true" />
+        <argument
+            android:name="orderID"
+            app:argType="integer" />
+        <argument
+            android:name="note"
+            app:argType="string"
+            app:nullable="true" />
+        <action
+            android:id="@+id/action_exceptionReasonsFragment_to_PODFragment"
+            app:destination="@id/PODFragment" />
+    </fragment>
+</navigation>

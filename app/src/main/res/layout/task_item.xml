@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    app:cardElevation="1dp"
+    android:layout_marginHorizontal="1dp"
+    android:layout_marginVertical="8dp"
+    app:cardCornerRadius="4dp"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <LinearLayout
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:layout_margin="4dp"
+        android:padding="8dp"
+        android:orientation="vertical">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <TextView
+            android:id="@+id/tvTaskCode"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:drawablePadding="4dp"
+            android:gravity="center_vertical"
+            android:layout_marginTop="4dp"
+            android:text="DT-SHP0723ZE"
+            style="@style/sub_title_style"
+           />
+        <TextView
+            android:id="@+id/tvTaskDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerVertical="true"
+            android:text="26 May,"
+            android:visibility="gone"
+            style="@style/title_style"
+            />
+        <TextView
+            android:id="@+id/tvTaskTime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@+id/tvTaskDate"
+            android:layout_centerVertical="true"
+            android:text="11:00 pm"
+            android:visibility="gone"
+            android:layout_alignBaseline="@+id/tvTaskDate"
+            android:layout_marginStart="4dp"
+            style="@style/sub_title_style"
+            />
+        <TextView
+            android:id="@+id/tvTaskActionLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/loaded"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:paddingTop="4dp"
+            android:paddingBottom="4dp"
+            android:textColor="@color/colorWhite"
+            android:background="@drawable/primary_solid_bg"
+            android:layout_alignParentEnd="true"
+            />
+    </RelativeLayout>
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="8dp"
+        android:background="@color/placeholder_color"
+        />
+    <TextView
+        android:id="@+id/tvTaskCustomer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:drawablePadding="4dp"
+        android:gravity="center_vertical"
+        android:text="Noug customer1"
+        style="@style/sub_title_style"
+        app:drawableStartCompat="@drawable/ic_customer" />
+    <TextView
+        android:id="@+id/tvTaskAddress"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:drawablePadding="4dp"
+        android:gravity="center_vertical"
+        android:text="Al Olaya, Riyadh, Saudi Arabia"
+        style="@style/sub_title_style"
+        app:drawableStartCompat="@drawable/ic_address" />
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        >
+        <TextView
+            android:id="@+id/tvPiecesCount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:drawablePadding="4dp"
+            android:text=" 2 Pieces"
+            app:drawableStartCompat="@drawable/ic_pieces_count" />
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            >
+            <ImageView
+                android:id="@+id/ivCostIcon"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:src="@drawable/ic_cost"
+                />
+            <TextView
+                android:id="@+id/tvTaskCost"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                style="@style/title_style"
+                android:textColor="@color/dark_gray"
+                android:text="200.00 SAR"
+                />
+        </LinearLayout>
+    </RelativeLayout>
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

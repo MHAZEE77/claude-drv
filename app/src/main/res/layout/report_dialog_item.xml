@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:orientation="vertical"
+        >
+        <TextView
+            android:id="@+id/tv_reportType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/title_style"
+            android:gravity="center_horizontal"
+            android:text="Car Accident"
+            />
+        <TextView
+            android:id="@+id/tv_reportDate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:layout_marginTop="8dp"
+            style="@style/sub_title_gray_style"
+            android:text="15-6-2023 05:00 pm"
+            />
+            <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/iv_reportImage"
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="8dp"
+            app:strokeWidth="1dp"
+              app:shapeAppearanceOverlay="@style/image_view_rounded"
+             />
+         <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_marginTop="8dp"
+            android:padding="16dp"
+            android:background="@drawable/report_image_bg"
+            >
+            <TextView
+            android:id="@+id/tv_reportDescription"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            style="@style/title_style"
+            android:gravity="start"
+            android:text="Lorem ipsum dolor sit amet consectetur. Eu risus a sit leo quam."
+            />
+        </LinearLayout>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>

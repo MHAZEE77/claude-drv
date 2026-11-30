@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/linearLayout"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:gravity="center"
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingEnd="16dp"
+    android:paddingBottom="16dp"
+    android:weightSum="3">
+
+    <TextView
+        android:id="@+id/itemName"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:gravity="center"
+        android:fontFamily="@font/regular"
+        android:text="@string/item_name"
+        android:textColor="@color/darkGray2"
+        android:textSize="16sp" />
+
+    <TextView
+        android:id="@+id/itemQuantity"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:fontFamily="@font/regular"
+        android:text="@string/quantity"
+        android:layout_gravity="center"
+        android:gravity="center"
+        android:textColor="@color/darkGray2"
+        android:textSize="16sp" />
+
+    <EditText
+        android:id="@+id/itemDelivered"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:inputType="number"
+        android:hint="@string/_0"
+        android:gravity="center"
+        android:background="@drawable/edit_text_bg"
+        android:textColor="@color/darkGray2" />
+
+</LinearLayout>

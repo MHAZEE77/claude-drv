@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <group android:checkableBehavior="single">
+    <item android:title="@string/delivery">
+        <menu>
+            <group android:checkableBehavior="single">
+            <item
+                android:id="@+id/nav_dashboard"
+                android:title="@string/dashboard"
+                android:icon="@drawable/home_ic"
+                android:checkable="true"
+               />
+            <item
+                android:id="@+id/nav_tasks"
+                android:title="@string/nav_tasks"
+                android:icon="@drawable/tasks_ic"
+                android:checkable="true"
+               />
+            <item
+                android:id="@+id/nav_report_issue"
+                android:title="@string/nav_report_issue"
+                android:icon="@drawable/report_issue_ic"
+                android:checkable="true"
+                />
+<!--            <item-->
+<!--                android:id="@+id/nav_drs"-->
+<!--                android:title="@string/nav_drs"-->
+<!--                android:icon="@drawable/del_ic"-->
+<!--                android:checkable="true"-->
+<!--                android:visible="false"-->
+<!--                />-->
+                <item
+                    android:id="@+id/nav_transactions"
+                    android:title="@string/transactions"
+                    android:icon="@drawable/transactions_ic"
+                    android:checkable="true"
+                    />
+            </group>
+        </menu>
+
+    </item>
+    <item android:title="@string/user">
+        <menu>
+            <group android:checkableBehavior="single">
+                <item
+                    android:id="@+id/nav_profile"
+                    android:title="@string/Profile"
+                    android:icon="@drawable/profile_icon"
+                    android:checkable="true"
+                    />
+                <item
+                    android:id="@+id/nav_vehicle"
+                    android:title="@string/nav_vehicle"
+                    android:icon="@drawable/odometer_ic"
+                    android:checkable="true"
+                    />
+                <item
+                    android:id="@+id/nav_performance"
+                    android:title="@string/nav_performance"
+                    android:icon="@drawable/performance_ic"
+                    android:checkable="true"
+                    />
+                <item
+                    android:id="@+id/nav_change_language"
+                    android:title="@string/nav_change_language"
+                    android:icon="@drawable/change_lang_icon"
+                    android:checkable="false"
+                    />
+                <item
+                    android:id="@+id/nav_log_out"
+                    app:actionLayout="@layout/log_out_layout"
+                    android:title="@null"
+                    android:checkable="false"/>
+            </group>
+        </menu>
+    </item>
+    </group>
+</menu>

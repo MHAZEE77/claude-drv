@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    android:paddingHorizontal="10dp"
+
+    android:paddingBottom="16dp">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardArrived"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="0dp"
+        android:layout_marginTop="4dp"
+        android:visibility="invisible"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@color/button_complete_bg_color"
+            android:paddingHorizontal="12dp"
+            android:paddingVertical="4dp"
+            android:text="@string/arrived"
+            style="@style/title_style"
+            android:textColor="@color/button_complete_text_color" />
+
+    </androidx.cardview.widget.CardView>
+
+    <ImageView
+        android:id="@+id/ic_record"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:src="@drawable/record"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <View
+        android:id="@+id/line"
+        android:layout_width="2dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="4dp"
+        android:background="@color/colorBackgroundDark"
+        app:layout_constraintEnd_toEndOf="@id/ic_record"
+        app:layout_constraintStart_toStartOf="@id/ic_record"
+        app:layout_constraintTop_toBottomOf="@id/ic_record"
+        app:layout_constraintBottom_toBottomOf="@id/textView3"/>
+
+    <TextView
+        android:id="@+id/tripAddress"
+        style="@style/title_style"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="8dp"
+        android:layout_marginEnd="8dp"
+        android:gravity="start"
+        android:lines="2"
+        android:ellipsize="end"
+        app:layout_constraintEnd_toStartOf="@id/cardArrived"
+        app:layout_constraintStart_toEndOf="@id/ic_record"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Mecca,Saudi Arabia Mecca,Saudi ArabiaMecca,Saudi Arabia"/>
+
+    <TextView
+        android:id="@+id/tripAddress2"
+        style="@style/sub_title_gray_style"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="start"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/tripAddress"
+        app:layout_constraintTop_toBottomOf="@id/tripAddress"
+        tools:text="First Mecca" />
+
+    <TextView
+        android:id="@+id/textView3"
+        style="@style/sub_title_gray_style"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:gravity="start"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/tripAddress"
+        app:layout_constraintTop_toBottomOf="@id/tripAddress2"
+        tools:text="Your trip start here" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

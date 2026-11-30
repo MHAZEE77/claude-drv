@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:fillViewport="true"
+   >
+
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/layout_trip_bg"
+        android:paddingStart="8dp"
+        android:paddingEnd="0dp"
+        android:paddingBottom="8dp">
+
+
+    <View
+        android:layout_width="0dp"
+        android:layout_height="4dp"
+        app:layout_constraintWidth_percent=".2"
+        android:layout_marginTop="8dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        android:background="@color/line_color"
+        />
+
+    <TextView
+        android:id="@+id/tripNumber"
+        style="@style/title_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="27dp"
+        android:text="@string/trip_1"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tripID"
+        style="@style/sub_title_gray_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:textSize="16sp"
+        app:layout_constraintBottom_toBottomOf="@id/tripNumber"
+        app:layout_constraintStart_toEndOf="@id/tripNumber"
+        tools:text="(AC346)" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/buttonStartTrip"
+        style="@style/title_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="16dp"
+        android:background="@drawable/button_enable_status"
+        android:paddingHorizontal="28dp"
+        android:text="@string/start_trip"
+        android:textAllCaps="false"
+        android:textColor="@color/colorWhite"
+        app:layout_constraintBottom_toBottomOf="@id/tripNumber"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/tripNumber" />
+
+    <TextView
+        android:id="@+id/totalOrdersTv"
+        style="@style/sub_title_gray_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/total_orders"
+        app:layout_constraintStart_toStartOf="@id/tripNumber"
+        app:layout_constraintTop_toBottomOf="@id/buttonStartTrip" />
+
+    <TextView
+        android:id="@+id/totalOrders"
+        style="@style/title_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="6dp"
+        android:textSize="14sp"
+        app:layout_constraintBottom_toBottomOf="@id/totalOrdersTv"
+        app:layout_constraintStart_toEndOf="@id/totalOrdersTv"
+        app:layout_constraintTop_toTopOf="@id/totalOrdersTv"
+        tools:text="2" />
+
+    <TextView
+        android:id="@+id/totalPackagesTv"
+        style="@style/sub_title_gray_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/total_packages"
+        app:layout_constraintBottom_toBottomOf="@id/totalOrders"
+        app:layout_constraintEnd_toEndOf="@id/buttonStartTrip"
+        app:layout_constraintTop_toTopOf="@id/totalOrders"
+      />
+
+        <TextView
+            android:id="@+id/totalPackages"
+            style="@style/title_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="2dp"
+            android:textSize="14sp"
+            app:layout_constraintBottom_toBottomOf="@id/totalPackagesTv"
+            app:layout_constraintStart_toEndOf="@id/totalPackagesTv"
+            app:layout_constraintTop_toTopOf="@id/totalPackagesTv"
+            tools:text="2" />
+        <TextView
+            android:id="@+id/dateLabel"
+            style="@style/sub_title_gray_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="@string/date"
+            app:layout_constraintTop_toBottomOf="@id/totalOrdersTv"
+            app:layout_constraintBottom_toTopOf="@+id/rvTrips"
+            app:layout_constraintStart_toStartOf="parent"/>
+    <TextView
+        android:id="@+id/date"
+        style="@style/title_style"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:ellipsize="end"
+        android:gravity="start"
+        android:maxLines="1"
+        android:textSize="12sp"
+        app:layout_constraintTop_toTopOf="@+id/dateLabel"
+        app:layout_constraintBottom_toBottomOf="@+id/dateLabel"
+        app:layout_constraintStart_toEndOf="@+id/dateLabel"
+        tools:text="22/5/2024 16:30:50 " />
+        <TextView
+            android:id="@+id/slotLabel"
+            style="@style/sub_title_gray_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/slot"
+            app:layout_constraintBottom_toBottomOf="@id/dateLabel"
+            app:layout_constraintStart_toStartOf="@+id/totalPackagesTv"
+            />
+        <TextView
+            android:id="@+id/slot"
+            style="@style/title_style"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="4dp"
+            android:ellipsize="end"
+            android:gravity="start"
+            android:textSize="12sp"
+            app:layout_constraintTop_toTopOf="@+id/slotLabel"
+            app:layout_constraintBottom_toBottomOf="@+id/slotLabel"
+            app:layout_constraintStart_toEndOf="@+id/slotLabel"
+            tools:text="9 am - 12 pm" />
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/rvTrips"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        app:layout_constraintEnd_toEndOf="@id/buttonStartTrip"
+        app:layout_constraintStart_toStartOf="@id/totalOrdersTv"
+        app:layout_constraintTop_toBottomOf="@id/dateLabel"
+        tools:itemCount="2"
+        tools:listitem="@layout/item_trip" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>

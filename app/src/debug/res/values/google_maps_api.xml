@@ -1,0 +1,23 @@
+<resources>
+    <!--
+
+    To get one, follow this link, follow the directions and press "Create" at the end:
+
+    https://console.developers.google.com/flows/enableapi?apiid=maps_android_backend&keyType=CLIENT_SIDE_ANDROID&r=07:5A:1F:99:D7:9B:D2:AD:FA:16:4A:B0:41:7C:26:0B:50:CF:CA:4E%3Bcom.silkysys.driver.activity
+
+    You can also add your credentials to an existing key, using these values:
+
+    Package name:
+    com.silkysys.driver.activity
+
+    SHA-1 certificate fingerprint:
+    07:5A:1F:99:D7:9B:D2:AD:FA:16:4A:B0:41:7C:26:0B:50:CF:CA:4E
+
+    Alternatively, follow the directions here:
+    https://developers.google.com/maps/documentation/android/start#get-key
+
+    Once you have your key (it starts with "AIza"), replace the "google_maps_key"
+    string in this file.
+    -->
+    <string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">AIzaSyDOsoYOTMavd3g9uXgu3b8ODpIziOfKQIU</string>
+</resources>

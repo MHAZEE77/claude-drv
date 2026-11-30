@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/report_issue_nav"
+    app:startDestination="@id/reportsHistoryFragment">
+
+    <fragment
+        android:id="@+id/reportsHistoryFragment"
+        android:name="com.silkysys.driver.app.reportIssue.reportsHistory.fragment.ReportsHistoryFragment"
+        android:label="Report Issue"
+        tools:layout="@layout/fragment_reports_history">
+        <action
+            android:id="@+id/action_reportsHistoryFragment_to_reportTypesFragment"
+            app:destination="@id/reportTypesFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/reportTypesFragment"
+        android:name="com.silkysys.driver.app.reportIssue.reportTypes.fragment.ReportTypesFragment"
+        android:label="Choose issue type"
+        tools:layout="@layout/fragment_report_types">
+        <action
+            android:id="@+id/action_reportTypesFragment_to_submitReportFragment"
+            app:destination="@id/submitReportFragment" />
+        <argument
+            android:name="reportId"
+            app:argType="integer" />
+    </fragment>
+    <fragment
+        android:id="@+id/submitReportFragment"
+        android:name="com.silkysys.driver.app.reportIssue.submitReport.fragment.SubmitReportFragment"
+        android:label="Submitting Issue"
+        tools:layout="@layout/fragment_submit_report">
+        <argument
+            android:name="reportId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_submitReportFragment_to_reportsHistoryFragment"
+            app:destination="@id/reportsHistoryFragment"
+            app:launchSingleTop="true"
+            app:popUpTo="@+id/report_issue_nav"
+            app:popUpToInclusive="true"/>
+    </fragment>
+</navigation>

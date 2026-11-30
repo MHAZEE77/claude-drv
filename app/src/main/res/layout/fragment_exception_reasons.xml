@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:background="@color/screenBG"
+    tools:context=".app.tasks.exceptions.fragment.ExceptionReasonsFragment">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:paddingBottom="16dp"
+         >
+        <include
+            layout="@layout/shared_bar"
+            android:id="@+id/collectBar"
+            />
+        <TextView
+            android:id="@+id/orderNumber"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="28dp"
+            android:fontFamily="@font/bold_medium"
+            android:textColor="@color/colorBackgroundDark"
+            android:textSize="20sp"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/collectBar"
+            tools:text="Order 20" />
+
+        <androidx.cardview.widget.CardView
+            android:id="@+id/card_order_status"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/orderNumber"
+            android:layout_marginEnd="15dp"
+            app:cardCornerRadius="8dp"
+            app:cardElevation="0dp"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@id/orderNumber"
+            app:cardBackgroundColor="@color/partial_action"
+            >
+            <TextView
+                android:id="@+id/order_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="partial-delivered"
+                android:paddingHorizontal="12dp"
+                android:paddingVertical="8dp"
+                style="@style/title_style"
+                android:textColor="@color/colorWhite"
+                />
+
+        </androidx.cardview.widget.CardView>
+
+        <TextView
+            android:id="@+id/chooseExceptionTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="@id/orderNumber"
+            app:layout_constraintTop_toBottomOf="@+id/orderNumber"
+            android:layout_marginTop="21dp"
+            style="@style/title_style"
+            android:visibility="gone"
+            android:textColor="@color/colorBlack"
+            android:text="@string/choose_the_exception_reason"
+            />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/exceptionReasonsRv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/chooseExceptionTv"
+            app:layout_constraintEnd_toEndOf="parent"
+            android:layout_marginTop="16dp"
+            tools:itemCount="3"
+            android:visibility="gone"
+             android:layout_marginStart="8dp"
+            tools:listitem="@layout/sub_reason_item"
+            android:layout_marginEnd="20dp"/>
+
+        <TextView
+            android:id="@+id/noteTv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="@id/orderNumber"
+            app:layout_constraintTop_toBottomOf="@id/exceptionReasonsRv"
+            android:layout_marginTop="16dp"
+            style="@style/sub_title_style"
+            android:visibility="gone"
+            android:text="@string/note_2"
+            />
+        <EditText
+            android:id="@+id/etNote"
+            android:layout_width="0dp"
+            android:layout_height="0dp"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/item_package_bg"
+            android:fontFamily="@font/regular"
+            android:gravity="top"
+            android:hint="@string/collect_note_hint"
+            android:inputType="text"
+            android:padding="14dp"
+            android:visibility="gone"
+            style="@style/sub_title_style"
+            android:textColor="@color/colorBlack"
+            android:textColorHint="@color/tabTextColor"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toEndOf="@id/exceptionReasonsRv"
+            app:layout_constraintHeight_percent=".15"
+            app:layout_constraintStart_toStartOf="@id/orderNumber"
+            app:layout_constraintTop_toBottomOf="@id/noteTv" />
+
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/buttonNext"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/button_next_bg"
+            android:fontFamily="@font/bold_medium"
+            android:text="@string/next"
+            android:textAllCaps="false"
+            android:enabled="true"
+            android:textColor="@color/colorWhite"
+            android:textSize="16sp"
+            android:visibility="gone"
+            app:layout_constraintEnd_toEndOf="@id/etNote"
+            app:layout_constraintStart_toStartOf="@id/etNote"
+            app:layout_constraintTop_toBottomOf="@id/etNote"
+            />
+
+
+
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.core.widget.NestedScrollView>
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="8dp">
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        style="@style/title_style"
+        android:text="@string/please_enter_the_client_verification_code"
+        />
+    <EditText
+        android:id="@+id/et_codeInDialog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/code"
+        android:layout_marginTop="16dp"
+        style="@style/edit_text_without_margins"
+        />
+    <Button
+        android:id="@+id/bt_verify"
+        android:text="@string/verify"
+        android:layout_height="48dp"
+        android:layout_marginTop="24dp"
+        app:backgroundTint="@color/colorAccent"
+        style="@style/button_without_margins"
+        />
+
+</LinearLayout>

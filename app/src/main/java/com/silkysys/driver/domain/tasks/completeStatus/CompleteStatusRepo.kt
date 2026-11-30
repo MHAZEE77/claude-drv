@@ -1,0 +1,17 @@
+package com.silkysys.driver.domain.tasks.completeStatus
+
+import com.silkysys.driver.data.base.BaseResult
+import com.silkysys.driver.data.base.WrappedListResponse
+import com.silkysys.driver.data.tasks.completeStatus.dto.CompleteStatusResponse
+import com.silkysys.driver.domain.tasks.completeStatus.entity.CompleteStatusEntity
+import kotlinx.coroutines.flow.Flow
+
+/**
+ *
+ * Created by: Mahmoud Ibrahim on 8/29/2023
+ * Email: mahmoudibrahiem57@gmail.com
+ *
+ **/
+interface CompleteStatusRepo {
+    suspend fun getCompleteStatus(): Flow<BaseResult<CompleteStatusEntity,WrappedListResponse<CompleteStatusResponse>>>
+}

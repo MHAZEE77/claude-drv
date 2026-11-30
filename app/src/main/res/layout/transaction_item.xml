@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="8dp"
+    android:layout_marginEnd="8dp"
+    android:layout_marginTop="8dp"
+    android:background="@drawable/items_border">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/trans_name"
+            style="@style/sub_title_style"
+            />
+        <TextView
+            android:id="@+id/tv_transName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Amet minim"
+            style="@style/sub_title_gray_style"
+            android:layout_alignParentEnd="true"
+            />
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+        <TextView
+            android:id="@+id/tv_paymentMethod"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/cash"
+            style="@style/sub_title_style"
+            android:textColor="@color/colorPrimary"
+            />
+        <TextView
+            android:id="@+id/tv_transAmount"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="200 SAR"
+            android:textColor="@color/colorAccent"
+            style="@style/sub_title_gray_style"
+            android:layout_alignParentEnd="true"
+            />
+    </RelativeLayout>
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp">
+        <TextView
+            android:id="@+id/tv_transStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pending"
+            style="@style/sub_title_style"
+            android:padding="8dp"
+            android:textColor="@color/colorPrimary"
+            android:background="@drawable/status_bg"
+            />
+        <TextView
+            android:id="@+id/tv_transDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="15/1/2024 12:30 PM"
+            style="@style/sub_title_gray_style"
+            android:layout_alignParentEnd="true"
+            />
+    </RelativeLayout>
+
+
+</LinearLayout>

@@ -1,0 +1,227 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+
+    <include
+        android:id="@+id/barLayout"
+        layout="@layout/custom_bar" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@+id/barLayout">
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/google_map"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:name="com.google.android.gms.maps.SupportMapFragment"
+        />
+            <ImageView
+                android:id="@+id/ivNavigation"
+                android:layout_width="64dp"
+                android:layout_height="64dp"
+                android:padding="4dp"
+                android:src="@drawable/navigation"
+                android:layout_alignParentEnd="true"
+                app:layout_constraintTop_toTopOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                android:layout_margin="8dp"
+                />
+            <ImageView
+                android:id="@+id/ivTracking"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:padding="4dp"
+                android:layout_margin="14dp"
+                android:src="@drawable/current_location"
+                android:background="@drawable/curent_location_bg"
+                android:layout_alignParentEnd="true"
+                app:layout_constraintTop_toBottomOf="@+id/ivNavigation"
+                app:layout_constraintEnd_toEndOf="parent"
+                 />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+    <androidx.coordinatorlayout.widget.CoordinatorLayout
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        android:id="@+id/coordinatorLayout"
+        android:layout_alignParentBottom="true"
+        app:behavior_hideable="true">
+
+        <FrameLayout
+            android:id="@+id/emptyContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bottom_sheet_bg"
+            android:paddingTop="16dp"
+            app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            style="@style/title_style"
+            android:padding="24dp"
+            android:text="@string/no_trip_or_orders_found"
+            />
+        </FrameLayout>
+        <FrameLayout
+            android:id="@+id/nearestContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bottom_sheet_bg"
+            android:paddingTop="16dp"
+            android:visibility="gone"
+            app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+            <RelativeLayout
+                android:id="@+id/nearestTaskLayout"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:orientation="vertical">
+                <View
+                    android:id="@+id/view"
+                    android:layout_width="64dp"
+                    android:layout_height="4dp"
+                    app:layout_constraintWidth_percent=".2"
+                    android:layout_marginTop="8dp"
+                    android:layout_gravity="center"
+                    android:layout_centerHorizontal="true"
+                    android:background="@color/line_color"
+                    />
+
+                <androidx.recyclerview.widget.RecyclerView
+                    android:id="@+id/rv_nearestTasks"
+                    android:layout_width="match_parent"
+                    android:layout_below="@id/view"
+                    android:layout_marginTop="6dp"
+                    android:layout_height="wrap_content" />
+            </RelativeLayout>
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/taskContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bottom_sheet_bg"
+            android:paddingTop="16dp"
+            android:visibility="gone"
+            app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+
+            <include
+                android:id="@+id/bottom_sheet_start_trip"
+                layout="@layout/bottom_sheet_start_trip"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                  />
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/frameCancelTrip"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bottom_sheet_bg"
+            android:paddingTop="16dp"
+            android:visibility="gone"
+            app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+            <include
+                android:id="@+id/frameStartTrip"
+                layout="@layout/bottom_sheet_cancel_trip"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                 />
+
+
+        </FrameLayout>
+
+        <FrameLayout
+            android:id="@+id/fl_reasonsBottomSheet"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bottom_sheet_bg"
+            android:visibility="gone"
+            app:layout_behavior="com.google.android.material.bottomsheet.BottomSheetBehavior">
+
+            <ScrollView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fillViewport="true">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical"
+                    android:padding="10dp">
+
+                    <RelativeLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:padding="8dp">
+
+                        <ImageView
+                            android:id="@+id/iv_backShowBottomSheet"
+                            android:layout_width="50dp"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentStart="true"
+                            android:layout_centerVertical="true"
+                            android:padding="5dp"
+                            android:src="@drawable/back_icon"
+                            android:visibility="invisible" />
+
+                        <TextView
+                            style="@style/title_style"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:layout_centerInParent="true"
+                            android:layout_centerVertical="true"
+                            android:text="@string/choose_ex_reason"
+                            android:textSize="14sp" />
+
+                        <ImageView
+                            android:id="@+id/iv_closeShowBottomSheet"
+                            android:layout_width="50dp"
+                            android:layout_height="wrap_content"
+                            android:layout_alignParentEnd="true"
+                            android:layout_centerVertical="true"
+                            android:padding="5dp"
+                            android:src="@drawable/close_ic" />
+                    </RelativeLayout>
+
+                    <androidx.recyclerview.widget.RecyclerView
+                        android:id="@+id/rv_Reasons"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:paddingBottom="24dp" />
+
+                    <Button
+                        android:id="@+id/bt_submitCancellation"
+                        style="@style/button_without_margins"
+                        android:layout_marginTop="8dp"
+                        android:text="@string/submit"
+                        android:textAllCaps="false"
+                        app:backgroundTint="@color/colorAccent" />
+                </LinearLayout>
+            </ScrollView>
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/btOptimizeRoute"
+            style="@style/button_without_margins"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_alignParentEnd="true"
+            android:layout_gravity="end|bottom"
+            android:background="@drawable/optimize_bg"
+            android:drawablePadding="4dp"
+            android:paddingStart="8dp"
+            android:paddingEnd="8dp"
+            android:text="@string/optimize_address"
+            app:drawableStartCompat="@drawable/optimize_route" />
+    </androidx.coordinatorlayout.widget.CoordinatorLayout>
+</RelativeLayout>

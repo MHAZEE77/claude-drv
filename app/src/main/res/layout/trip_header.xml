@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="4dp"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <TextView
+        android:id="@+id/orderNumber"
+        style="@style/title_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:textColor="@color/colorBackgroundDark"
+        android:textSize="20sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="Order 20" />
+
+    <TextView
+        android:id="@+id/orderPrice"
+        style="@style/title_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:textColor="@color/colorAccent"
+        android:textSize="20sp"
+        app:layout_constraintBottom_toBottomOf="@id/orderNumber"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/orderNumber"
+        tools:text="100 SAR" />
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:id="@+id/constraintLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:orientation="horizontal"
+        android:padding="2dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="@id/orderNumber"
+        app:layout_constraintTop_toBottomOf="@id/orderNumber">
+
+        <TextView
+            android:id="@+id/packageCount"
+            style="@style/sub_title_gray_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="2 Packages" />
+
+        <TextView
+            android:id="@+id/tripTime"
+            style="@style/sub_title_gray_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            app:layout_constraintBottom_toBottomOf="@id/packageCount"
+            app:layout_constraintStart_toEndOf="@id/dott"
+            app:layout_constraintTop_toTopOf="@id/packageCount"
+            tools:text="1 h 22 min" />
+
+        <TextView
+            android:id="@+id/dott"
+            style="@style/sub_title_gray_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginBottom="12dp"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/packageCount"
+            app:layout_constraintStart_toEndOf="@id/packageCount"
+            app:layout_constraintTop_toTopOf="@id/packageCount"
+            android:text="." />
+
+        <TextView
+            android:id="@+id/dott2"
+            style="@style/sub_title_gray_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:layout_marginBottom="12dp"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            app:layout_constraintBottom_toBottomOf="@id/tripTime"
+            app:layout_constraintStart_toEndOf="@id/tripTime"
+            app:layout_constraintTop_toTopOf="@id/tripTime"
+            android:text="." />
+
+        <TextView
+            android:id="@+id/tripDistance"
+            style="@style/sub_title_gray_style"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            app:layout_constraintBottom_toBottomOf="@id/packageCount"
+            app:layout_constraintStart_toEndOf="@id/dott2"
+            app:layout_constraintTop_toTopOf="@id/packageCount"
+            tools:text="1.5 K" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

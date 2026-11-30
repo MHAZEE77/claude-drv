@@ -1,0 +1,84 @@
+image: mingc/android-build-box:latest
+#
+pipelines:
+  branches:
+    master:
+      - step:
+          name: "Build [DEBUG] and upload Debug APKs"
+          size: 2x
+          caches:
+            - gradle
+            - docker
+          script:
+            - echo "START script build-debug.sh"
+            - chmod +x build-debug.sh
+            - ./build-debug.sh
+            - echo "END script build-debug.sh - artifacts we [DEBUG] build can be downloaded..."
+            - mv app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/debug/DriverSandbox.apk
+            - pipe: atlassian/bitbucket-upload-file:0.7.1
+              variables:
+                BITBUCKET_ACCESS_TOKEN: $BITBUCKET_ACCESS_TOKEN
+                FILENAME: "app/build/outputs/apk/mobile/debug/DriverSandbox.apk"
+                FILE_PATH: "artifacts/DriverSandbox.apk"
+          artifacts:
+            - "app/build/outputs/apk/debug/DriverSandbox.apk"
+      - step:
+          name: "Build [RELEASE] and upload signed APKs"
+          size: 2x
+          caches:
+            - gradle
+            - docker
+          script:
+            - echo "START script build-release.sh"
+            - chmod +x build-release.sh  # Ensure this file exists and is executable
+            - ./build-release.sh
+            - echo "END script build-release.sh - signed APKs uploaded."
+            - mv app/build/outputs/apk/release/app-release.apk app/build/outputs/apk/release/DriverProduction.apk
+            - pipe: atlassian/bitbucket-upload-file:0.7.1
+              variables:
+                BITBUCKET_ACCESS_TOKEN: $BITBUCKET_ACCESS_TOKEN
+                FILENAME: "app/build/outputs/apk/release/DriverProduction.apk"
+                FILE_PATH: "artifacts/DriverProduction.apk"
+
+          artifacts:
+            - "app/build/outputs/apk/mobile/release/DriverProduction.apk"
+    Development:
+      - step:
+          name: "Build [DEBUG] and upload Debug APKs"
+          size: 2x
+          caches:
+            - gradle
+            - docker
+          script:
+            - echo "START script build-debug.sh"
+            - chmod +x build-debug.sh
+            - ./build-debug.sh
+            - echo "END script build-debug.sh - artifacts we [DEBUG] build can be downloaded..."
+            - mv app/build/outputs/apk/debug/app-debug.apk app/build/outputs/apk/debug/DriverSandbox.apk
+            - pipe: atlassian/bitbucket-upload-file:0.7.1
+              variables:
+                BITBUCKET_ACCESS_TOKEN: $BITBUCKET_ACCESS_TOKEN
+                FILENAME: "app/build/outputs/apk/debug/DriverSandbox.apk"
+                FILE_PATH: "artifacts/DriverSandbox.apk"
+          artifacts:
+            - "app/build/outputs/apk/debug/DriverSandbox.apk"
+      - step:
+          name: "Build [RELEASE] and upload signed APKs"
+          size: 2x
+          caches:
+            - gradle
+            - docker
+          script:
+            - echo "START script build-release.sh"
+            - chmod +x build-release.sh  # Ensure this file exists and is executable
+            - ./build-release.sh
+            - echo "END script build-release.sh - signed APKs uploaded."
+            - mv app/build/outputs/apk/release/app-release.apk app/build/outputs/apk/release/DriverProduction.apk
+            - pipe: atlassian/bitbucket-upload-file:0.7.1
+              variables:
+                BITBUCKET_ACCESS_TOKEN: $BITBUCKET_ACCESS_TOKEN
+                FILENAME: "app/build/outputs/apk/release/DriverProduction.apk"
+                FILE_PATH: "artifacts/DriverProduction.apk"
+
+          artifacts:
+            - "app/build/outputs/apk/mobile/release/DriverProduction.apk"

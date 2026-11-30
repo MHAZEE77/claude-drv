@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"
+        android:background="@color/screenBG"
+        android:orientation="vertical"
+        android:layout_marginBottom="64dp"
+        >
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_FuelValues"
+            android:layout_margin="8dp"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            />
+        <LinearLayout
+            android:id="@+id/linEmptyFuel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:visibility="gone"
+            android:orientation="vertical">
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:src="@drawable/empty_ic"
+                />
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/title_style"
+                android:gravity="center_horizontal"
+                android:text="There are no fuel values"
+                />
+        </LinearLayout>
+    </LinearLayout>
+    <Button
+        android:id="@+id/bt_reportFuel"
+        style="@style/button_style"
+        app:backgroundTint="@color/colorAccent"
+        android:background="@color/colorAccent"
+        android:layout_alignParentBottom="true"
+        android:text="@string/report_fuel"
+        />
+</RelativeLayout>

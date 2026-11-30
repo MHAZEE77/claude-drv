@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    android:layout_height="wrap_content"
+    android:layout_width="match_parent"
+    android:layout_margin="4dp"
+      android:background="@drawable/items_border"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:padding="16dp"
+        android:gravity="center_vertical"
+        >
+        <TextView
+            android:id="@+id/tv_reportName"
+            android:layout_width="wrap_content"
+            android:layout_height="24dp"
+            android:text="Report Type"
+            style="@style/sub_title_style"
+
+            />
+        <TextView
+            android:id="@+id/tv_reportdate"
+            android:layout_width="wrap_content"
+            android:layout_height="24dp"
+            android:text="11/5/2023 11:00 pm"
+            style="@style/sub_title_gray_style"
+            android:layout_alignParentEnd="true"
+            />
+
+    </RelativeLayout>
+</LinearLayout>

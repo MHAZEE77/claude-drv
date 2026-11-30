@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#021da5</color>
+    <color name="colorPrimaryDark">#021da5</color>
+    <color name="colorAccent">#12BC8E</color>
+    <color name="selectedItem">#E1E6FF</color>
+    <color name="colorBackgroundLight">#FFFFFF</color>
+    <color name="screenBG">#F5F5F5</color>
+    <color name="item_bg">#F4F5FA</color>
+    <color name="task_item_bg">#E6E8F6</color>
+    <color name="colorAccentLight">#ECF6FF</color>
+    <color name="colorBackgroundDark">#021DA5</color>
+    <color name="colorAccentDark">#6EA95C</color>
+    <color name="colorWhite">#FFFFFF</color>
+    <color name="placeholder_color">#90A4AE</color>
+    <color name="transparent" >#4D000000</color>
+    <color name="scanner_line">#00ceff</color>
+    <color name="primaryText">#172B4D</color>
+    <color name="secondaryText">#BF172B4D</color>
+    <color name="colorBlack">#BF000000</color>
+    <color name="textColorDarker">#5b5b5b</color>
+    <color name="tabTextColor">#919191</color>
+    <color name="connectivity">#002AFF</color>
+    <color name="success">#21AC9F</color>
+    <color name="activity">#00A3BF</color>
+    <color name="warning">#FFAB00</color>
+    <color name="golden">#AB9E2A</color>
+    <color name="failure">#CC3E1A</color>
+    <color name="tags">#091E42</color>
+    <color name="tabSelected">#E1E4F2</color>
+    <color name="pendingStatus">#ABABAB</color>
+    <color name="disabledColor">#C5C5C5</color>
+    <color name="dividerColor">#D2D2D2</color>
+    <color name="red">#CF1020</color>
+    <color name="off_duty_color">#CF1020</color>
+    <color name="delayed">#ED4C4C</color>
+    <color name="todo">#5DBD3C</color>
+    <color name="inProgress">#D0C240</color>
+    <color name="purple">#9374DE</color>
+    <color name="tab_not_selected_bg">#F8F8F8</color>
+    <color name="total_bg">#d2e7d6</color>
+    <color name="pending_bg">#f2eacc</color>
+    <color name="issues_bg">#f0d6d4</color>
+    <color name="delivery_bg">#ccd2ee</color>
+    <color name="light_gray">#F6F6F6</color>
+    <color name="started_bg">#e9efff</color>
+    <color name="notDelivered_bg">#f4f1e3</color>
+    <color name="picked_bg">#F5EFE9</color>
+    <color name="arrived_bg">#f1e5e2</color>
+    <color name="canceled_bg">#F4E4E7</color>
+    <color name="assigned_bg">#E9EFFF</color>
+    <color name="completed_bg">#DEF0F0</color>
+    <color name="partial_completed_bg">#EBE6F4</color>
+
+    <color name="arrived_action">#FF8D31</color>
+    <color name="not_delivered_action">#F1C40F</color>
+    <color name="assigned_action">#518EF8</color>
+    <color name="picked_action">#FFB345</color>
+    <color name="cancelled_action">#F14336</color>
+    <color name="partial_action">#9B59B6</color>
+    <color name="line_color">#AEB8CF</color>
+
+    <color name="darkGray">#555B6C</color>
+    <color name="lightGray">#D9D9D9</color>
+    <color name="darkGray2">#6B6B6B</color>
+
+    <color name="card_bg">#F4F5FA</color>
+    <color name="orange_color">#FFB345</color>
+    <color name="item_trip_bg">#1A11E3AB</color>
+    <color name="button_complete_text_color">#EF9614</color>
+    <color name="button_complete_bg_color">#0DEF9614</color>
+    <color name="home_trip_bg_color">#F0F0F0</color>
+
+    <color name="colorScheduled">#11E3AB</color>
+    <color name="colorOrderTimelineStatus">#0D021DA5</color>
+    <color name="dark_gray">#363D40</color>
+
+
+</resources>

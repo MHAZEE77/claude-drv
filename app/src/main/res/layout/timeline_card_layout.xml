@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="12dp"
+
+ >
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:id="@+id/view1"
+        android:background="@color/lightGray"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="@id/cardIconTimeline"
+        app:layout_constraintEnd_toEndOf="@id/cardIconTimeline"
+        app:layout_constraintBottom_toTopOf="@id/cardIconTimeline"
+        />
+
+
+    <TextView
+        android:id="@+id/textDay"
+        style="@style/title_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:paddingHorizontal="4dp"
+        android:textSize="14sp"
+        android:layout_marginTop="32dp"
+        app:layout_constraintStart_toEndOf="@id/textHour"
+        app:layout_constraintTop_toTopOf="parent"
+        tools:text="19" />
+
+    <TextView
+        android:id="@+id/textMonth"
+        style="@style/sub_title_gray_style"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:textSize="14sp"
+        app:layout_constraintEnd_toEndOf="@+id/textDay"
+        app:layout_constraintStart_toStartOf="@id/textDay"
+        app:layout_constraintTop_toBottomOf="@id/textDay"
+        tools:text="Feb" />
+
+    <TextView
+        android:id="@+id/textHour"
+        style="@style/title_style"
+        android:layout_width="0dp"
+        app:layout_constraintWidth_percent=".2"
+        android:layout_height="wrap_content"
+        android:textSize="14sp"
+        android:gravity="end"
+        android:lineSpacingExtra="4dp"
+        android:textDirection="locale"
+        android:paddingHorizontal="2dp"
+        app:layout_constraintBottom_toBottomOf="@id/textMonth"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@id/textDay"
+        tools:text="8.00 AM" />
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/cardIconTimeline"
+        android:layout_width="20dp"
+        android:layout_height="20dp"
+        android:layout_marginStart="8dp"
+        app:cardCornerRadius="100dp"
+        app:cardElevation="1dp"
+        app:layout_constraintStart_toEndOf="@id/textDay"
+        app:layout_constraintTop_toTopOf="@id/textDay">
+
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:layout_margin="2dp"
+            android:src="@drawable/icon_timeline_bg" />
+
+    </androidx.cardview.widget.CardView>
+
+    <View
+        android:layout_width="1dp"
+        android:layout_height="0dp"
+        android:background="@color/lightGray"
+        app:layout_constraintTop_toBottomOf="@id/cardIconTimeline"
+        app:layout_constraintStart_toStartOf="@id/cardIconTimeline"
+        app:layout_constraintEnd_toEndOf="@id/cardIconTimeline"
+        app:layout_constraintBottom_toBottomOf="@id/viewGuideline"
+        />
+    <View
+        android:id="@+id/viewGuideline"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        app:layout_constraintTop_toBottomOf="@id/textNote"
+        android:layout_marginTop="16dp"
+        android:orientation="horizontal"
+         android:visibility="invisible"
+        />
+
+    <TextView
+        android:id="@+id/textTaskStatus"
+        style="@style/title_style"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="10dp"
+        android:layout_marginTop="2dp"
+        android:layout_marginBottom="8dp"
+        android:gravity="start"
+        android:layout_marginEnd="8dp"
+        android:textDirection="locale"
+        app:layout_constraintBottom_toBottomOf="@id/cardIconTimeline"
+        app:layout_constraintEnd_toStartOf="@+id/orderCode"
+        app:layout_constraintStart_toEndOf="@id/cardIconTimeline"
+        app:layout_constraintTop_toTopOf="@id/cardIconTimeline"
+        tools:text="Created Task " />
+
+    <ImageView
+        android:id="@+id/iconProfileTimeline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:layoutDirection="locale"
+        android:src="@drawable/icon_profile_timeline"
+        app:layout_constraintStart_toStartOf="@id/textTaskStatus"
+        app:layout_constraintTop_toBottomOf="@id/orderCode" />
+
+    <TextView
+        android:id="@+id/textNote"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="@id/iconProfileTimeline"
+        app:layout_constraintTop_toBottomOf="@id/iconProfileTimeline"
+        app:layout_constraintEnd_toEndOf="@id/orderCode"
+        android:layout_marginTop="8dp"
+        android:padding="4dp"
+        android:visibility="gone"
+        style="@style/sub_title_gray_style"
+        android:text="@string/dummy_note"
+        />
+
+    <TextView
+        android:id="@+id/textAssignerName"
+        style="@style/sub_title_style"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="4dp"
+        android:gravity="start"
+        app:layout_constraintEnd_toEndOf="@id/orderCode"
+        android:layout_marginEnd="6dp"
+        android:textDirection="locale"
+        android:layoutDirection="locale"
+        app:layout_constraintBottom_toBottomOf="@id/iconProfileTimeline"
+        app:layout_constraintStart_toEndOf="@id/iconProfileTimeline"
+        app:layout_constraintTop_toTopOf="@id/iconProfileTimeline"
+        tools:text="Ahmed Ghanem" />
+
+    <TextView
+        android:id="@+id/orderCode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:textColor="@color/colorBackgroundDark"
+        tools:text="ORD-234"
+        android:visibility="invisible"
+        style="@style/sub_title_style"
+        android:paddingHorizontal="12dp"
+        android:paddingVertical="8dp"
+        android:background="@drawable/order_status_bg"
+        app:layout_constraintTop_toTopOf="@id/textTaskStatus"
+        app:layout_constraintBottom_toBottomOf="@id/textTaskStatus"
+        />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

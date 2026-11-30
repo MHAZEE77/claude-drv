@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".app.tasks.scanPackages.activity.ScanPackagesActivity">
+
+    <include
+        android:id="@+id/customTopBar"
+        layout="@layout/shared_bar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+    <!-- TabLayout for tabs -->
+    <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayout"
+        android:layout_width="match_parent"
+        android:layout_height="40dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginHorizontal="16dp"
+        android:layout_below="@id/customTopBar"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"
+        app:tabIndicatorColor="@color/colorPrimary"
+        style="@style/tab_style"
+         />
+
+    <!-- ViewPager to manage fragments -->
+    <androidx.viewpager2.widget.ViewPager2
+        android:id="@+id/viewPager"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tabLayout"
+        android:layout_margin="10dp"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentEnd="true"/>
+<!--    <include-->
+<!--        android:id="@+id/scanPackagesLayoutContainer"-->
+<!--        layout="@layout/fragment_scan_package"-->
+<!--        android:layout_width="match_parent"-->
+<!--        android:layout_height="0dp"-->
+<!--        android:layout_alignTop="@id/viewPager"-->
+<!--        android:layout_alignBottom="@id/viewPager"-->
+<!--        android:layout_toStartOf="@id/viewPager"-->
+<!--        android:layout_alignEnd="@id/viewPager"-->
+<!--        android:visibility="visible" />-->
+
+
+</RelativeLayout>

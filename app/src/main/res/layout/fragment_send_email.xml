@@ -1,0 +1,47 @@
+<RelativeLayout xmlns:tools="http://schemas.android.com/tools"
+    android:layout_height="match_parent"
+    android:layout_width="match_parent"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout
+        android:layout_height="match_parent"
+        android:layout_width="match_parent"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:src="@drawable/login_logo"
+            android:layout_marginTop="32dp"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/enter_your_email_address_to_send_you_new_password"
+            android:layout_marginTop="10dp"
+            style="@style/sub_title_style"
+            android:lineSpacingExtra="4dp"
+            android:gravity="center_horizontal"
+            android:textSize="16sp"
+            />
+
+        <EditText
+            android:id="@+id/et_email"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="@string/email"
+            android:paddingStart="16dp"
+            android:paddingEnd="16dp"
+            android:drawableStart="@drawable/email_icon"
+            android:drawablePadding="10dp"
+            android:layout_marginTop="48dp"
+            style="@style/edit_text_auth_style"
+            tools:ignore="TextFields" />
+        <Button
+            android:id="@+id/bt_sendEmail"
+            android:text="@string/send"
+            style="@style/button_style"
+            android:layout_marginTop="24dp"
+            />
+
+    </LinearLayout>
+</RelativeLayout>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="500dp"
+    >
+    <com.silkysys.driver.app.tasks.pod.fragment.CaptureSignatureView
+        android:id="@+id/captureSignatureView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_marginBottom="50dp"
+        />
+
+    <LinearLayout
+        android:id="@+id/buttonContainer"
+        android:layout_width="match_parent"
+        android:layout_height="80dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:background="@color/screenBG"
+       android:layout_alignParentBottom="true"
+        android:padding="4dp"
+        >
+        <Button
+            android:id="@+id/bt_cancelSignature"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            android:textAllCaps="false"
+            android:text="@string/clear"
+            android:textColor="@color/red"
+            app:backgroundTint="@null"
+            android:background="@drawable/cancel_bg"
+            />
+        <Button
+            android:id="@+id/bt_completeSignature"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_margin="8dp"
+            android:textAllCaps="false"
+            android:text="@string/submit_label"
+            app:backgroundTint="@null"
+            android:backgroundTint="@color/colorAccent"
+            android:background="@drawable/button_enable_status"
+            />
+    </LinearLayout>
+
+</RelativeLayout>
